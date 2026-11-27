@@ -1,0 +1,9 @@
+name: andromeda
+
+services:
+  web:
+    image: andromeda-web
+    build: .
+    ports: ["127.0.0.1:3400:3400"]
+    read_only: true
+    tmpfs: [/tmp]

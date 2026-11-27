@@ -1,0 +1,16 @@
+.git
+.gitignore
+.claude
+CLAUDE.md
+AGENTS.md
+.env
+.env.*
+**/node_modules
+**/.nuxt
+**/.output
+**/*.test.ts
+vitest.config.ts
+README.md
+Dockerfile
+compose.yaml
+.dockerignore
